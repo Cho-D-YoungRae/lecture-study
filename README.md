@@ -7,6 +7,7 @@
 3. [모든 개발자를 위한 HTTP 웹 기본 지식](./03-http-web-basic) - `inflearn`, `김영한`
 4. [실전! 스프링 부트와 JPA 활용1 - 웹 어플리케이션 개발](./04-springboot-jpa-web-app) - `inflearn`, `김영한`
 5. [자바 ORM 표준 JPA 프로그래밍 - 기본편](./05-jpa-basic) - `inflearn`
+   - [[2027 리뉴얼] 자바 ORM 표준 JPA 프로그래밍 - 기본편](./05-jpa-basic-renewal) - `inflearn`, `김영한`
 6. [실전! 스프링 부트와 JPA 활용2 - API 개발과 성능 최적화](./06-springboot-jpa-api) - `inflearn`, `김영한`
 7. [실전! 스프링 데이터 JPA](./07-spring-data-jpa) - `inflearn`, `김영한`
 8. [실전! Querydsl](./08-querydsl) - `inflearn`, `김영한`
@@ -62,3 +63,4 @@
 58. [제미니의 개발실무 - 커머스 백엔드 기본편](./58-commerce-backend-basic) - `inflearn`, `제미니`
 59. [제미니의 개발실무 - 커머스 백엔드 레거시와 AI 활용편](./59-commerce-backend-legacy-ai) - `inflearn`, `제미니`
 60. [김영한의 실전 데이터베이스 - 설계 2편, 실무에서 반드시 마주치는 9가지 설계 패턴](./60-db-design-2) - `inflearn`, `김영한`
+61. [김영한의 실전 데이터베이스 - 성능 최적화, 실행 계획과 인덱스 완전 정복](./61-db-performance-optimization) - `inflearn`, `김영한`
