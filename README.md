@@ -62,5 +62,6 @@
 57. [맞춤형 LLM 만들기 : 처음 시작하는 분을 위한 RAG 기초 개념부터 멀티모달·Agent 실습까지](./57-custom-llm-rag-multimodal) - `inflearn`, `HappyAI`
 58. [제미니의 개발실무 - 커머스 백엔드 기본편](./58-commerce-backend-basic) - `inflearn`, `제미니`
 59. [제미니의 개발실무 - 커머스 백엔드 레거시와 AI 활용편](./59-commerce-backend-legacy-ai) - `inflearn`, `제미니`
-60. [김영한의 실전 데이터베이스 - 설계 2편, 실무에서 반드시 마주치는 9가지 설계 패턴](./60-db-design-2) - `inflearn`, `김영한`
-61. [김영한의 실전 데이터베이스 - 성능 최적화, 실행 계획과 인덱스 완전 정복](./61-db-performance-optimization) - `inflearn`, `김영한`
+60. [김영한의 실전 데이터베이스 - 설계 1편, 현대적 데이터 모델링 완전 정복](./60-db-design-1) - `inflearn`, `김영한`
+61. [김영한의 실전 데이터베이스 - 설계 2편, 실무에서 반드시 마주치는 9가지 설계 패턴](./61-db-design-2) - `inflearn`, `김영한`
+62. [김영한의 실전 데이터베이스 - 성능 최적화, 실행 계획과 인덱스 완전 정복](./62-db-performance-optimization) - `inflearn`, `김영한`
